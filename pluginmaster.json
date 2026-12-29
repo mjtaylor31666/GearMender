@@ -1,0 +1,30 @@
+[
+  {
+    "Author": "mjtaylor31666",
+    "Name": "GearMender",
+    "InternalName": "GearMender",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "One-click equipped gear repair trips with unlocked aetherytes, vnavmesh walking, NPC repair and optional durability-triggered automation.",
+    "Punchline": "One click to find a mender, travel and repair your gear.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "Tags": [
+      "repair",
+      "gear",
+      "utility",
+      "durability"
+    ],
+    "RepoUrl": "https://github.com/mjtaylor31666/GearMender",
+    "Changelog": "Initial release: Repair Now, nearest supported mender routing, configurable thresholds and gil limits.",
+    "TestingAssemblyVersion": null,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mjtaylor31666/GearMender/main/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mjtaylor31666/GearMender/main/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1798564473"
+  }
+]
